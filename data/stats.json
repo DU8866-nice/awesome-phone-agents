@@ -2,143 +2,143 @@
  "AAswordman/Operit": {
   "archived": false,
   "created": "2025-03-15",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "LGPL-3.0",
   "pushed": "2026-11-18",
-  "stars": 9791
+  "stars": 9941
  },
  "AltanS/collie": {
   "archived": false,
   "created": "2026-06-28",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "MIT",
-  "pushed": "2026-11-23",
-  "stars": 1697
+  "pushed": "2026-11-29",
+  "stars": 1728
  },
  "ComputerUseAgent/AutoCua": {
   "archived": false,
   "created": "2026-10-08",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "MIT",
-  "pushed": "2026-11-20",
-  "stars": 1254
+  "pushed": "2026-11-29",
+  "stars": 1441
  },
  "DIYgod/pinky": {
   "archived": false,
   "created": "2026-11-06",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "Apache-2.0",
-  "pushed": "2026-11-23",
-  "stars": 2705
+  "pushed": "2026-11-30",
+  "stars": 2907
  },
  "DSH-APP/DSHA": {
   "archived": false,
   "created": "2026-08-14",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "MIT",
-  "pushed": "2026-11-14",
-  "stars": 3664
+  "pushed": "2026-11-27",
+  "stars": 3780
  },
  "Genymobile/scrcpy": {
   "archived": false,
   "created": "2017-11-21",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "Apache-2.0",
-  "pushed": "2026-11-22",
-  "stars": 155458
+  "pushed": "2026-11-26",
+  "stars": 156155
  },
  "HKUDS/PhoneGo": {
   "archived": false,
   "created": "2025-10-19",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "MIT",
-  "pushed": "2026-11-21",
-  "stars": 1453
+  "pushed": "2026-11-26",
+  "stars": 1512
  },
  "IPADS-SAI/MobiAgent": {
   "archived": false,
   "created": "2025-08-29",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "Apache-2.0",
   "pushed": "2026-07-17",
-  "stars": 1936
+  "stars": 1939
  },
  "JMAN730/opendroid": {
   "archived": false,
   "created": "2026-05-21",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "NOASSERTION",
-  "pushed": "2026-11-10",
-  "stars": 1302
+  "pushed": "2026-11-25",
+  "stars": 1322
  },
  "K9i-0/ccpocket": {
   "archived": false,
   "created": "2026-02-06",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "MIT",
-  "pushed": "2026-11-23",
-  "stars": 1109
+  "pushed": "2026-11-30",
+  "stars": 1118
  },
  "Louis-CFM/coucou": {
   "archived": false,
   "created": "2026-09-27",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "MIT",
-  "pushed": "2026-11-23",
-  "stars": 7406
+  "pushed": "2026-11-30",
+  "stars": 7522
  },
  "Mangi-11/Eta": {
   "archived": false,
   "created": "2026-03-26",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "GPL-3.0",
-  "pushed": "2026-11-22",
-  "stars": 3098
+  "pushed": "2026-11-28",
+  "stars": 3275
  },
  "ModalityDance/PalmClaw": {
   "archived": false,
   "created": "2026-03-15",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "AGPL-3.0",
   "pushed": "2026-11-20",
-  "stars": 1185
+  "stars": 1188
  },
  "Nexting-ai/nexting": {
   "archived": false,
   "created": "2026-03-10",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "MIT",
   "pushed": "2026-11-21",
-  "stars": 2392
+  "stars": 2417
  },
  "OSU-NLP-Group/GUI-Agents-Paper-List": {
   "archived": false,
   "created": "2024-10-30",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": null,
-  "pushed": "2026-11-17",
-  "stars": 934
+  "pushed": "2026-11-26",
+  "stars": 936
  },
  "OpenBMB/AgentCPM-GUI": {
   "archived": false,
   "created": "2025-05-13",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "Apache-2.0",
   "pushed": "2026-01-11",
-  "stars": 1432
+  "stars": 1434
  },
  "OpenMinis/iCTRL": {
   "archived": false,
   "created": "2026-07-04",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "Apache-2.0",
   "pushed": "2026-11-12",
-  "stars": 648
+  "stars": 683
  },
  "PhoneLLM/Awesome-LLM-Powered-Phone-GUI-Agents": {
   "archived": false,
   "created": "2024-12-29",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "Apache-2.0",
   "pushed": "2026-09-16",
   "stars": 186
@@ -146,159 +146,159 @@
  "TencentQQGYLab/AppAgent": {
   "archived": false,
   "created": "2023-12-20",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "MIT",
   "pushed": "2025-03-19",
-  "stars": 6924
+  "stars": 6926
  },
  "Tongyi-MAI/MAI-UI": {
   "archived": false,
   "created": "2025-12-15",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": null,
   "pushed": "2026-08-19",
-  "stars": 2435
+  "stars": 2438
  },
  "Turbo1123/roubao": {
   "archived": false,
   "created": "2025-12-09",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "MIT",
   "pushed": "2026-11-09",
-  "stars": 2423
+  "stars": 2429
  },
  "WSK-build/DSHBox": {
   "archived": false,
   "created": "2026-08-17",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "GPL-3.0",
-  "pushed": "2026-11-16",
-  "stars": 767
+  "pushed": "2026-11-30",
+  "stars": 804
  },
  "X-PLUG/MobileAgent": {
   "archived": false,
   "created": "2024-01-26",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "MIT",
   "pushed": "2026-11-03",
-  "stars": 9397
+  "stars": 9417
  },
  "agents-io/PokeClaw": {
   "archived": false,
   "created": "2026-04-06",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "Apache-2.0",
-  "pushed": "2026-06-02",
-  "stars": 1167
+  "pushed": "2026-11-28",
+  "stars": 1181
  },
  "budtmo/docker-android": {
   "archived": false,
   "created": "2016-12-22",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "NOASSERTION",
-  "pushed": "2026-11-23",
-  "stars": 16193
+  "pushed": "2026-11-30",
+  "stars": 16216
  },
  "callstack/agent-device": {
   "archived": false,
   "created": "2026-01-30",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "MIT",
-  "pushed": "2026-11-23",
-  "stars": 5491
+  "pushed": "2026-11-30",
+  "stars": 5563
  },
  "ccch1mneyyy/dsh-Go": {
   "archived": false,
   "created": "2026-10-25",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "AGPL-3.0",
-  "pushed": "2026-11-23",
-  "stars": 30508
+  "pushed": "2026-11-30",
+  "stars": 34930
  },
  "danielealbano/android-remote-control-mcp": {
   "archived": false,
   "created": "2026-02-11",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "NOASSERTION",
-  "pushed": "2026-11-23",
-  "stars": 861
+  "pushed": "2026-11-27",
+  "stars": 877
  },
  "droidrun/mobilerun": {
   "archived": false,
   "created": "2025-04-12",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "MIT",
-  "pushed": "2026-11-18",
-  "stars": 10100
+  "pushed": "2026-11-29",
+  "stars": 10157
  },
  "getpaseo/paseo": {
   "archived": false,
   "created": "2025-10-13",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "NOASSERTION",
-  "pushed": "2026-11-23",
-  "stars": 24749
+  "pushed": "2026-11-30",
+  "stars": 26366
  },
  "google-research/android_world": {
   "archived": false,
   "created": "2024-05-13",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "Apache-2.0",
   "pushed": "2026-11-10",
-  "stars": 1021
+  "stars": 1032
  },
  "google/artemis": {
   "archived": false,
   "created": "2026-08-13",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "Apache-2.0",
   "pushed": "2026-10-01",
-  "stars": 17933
+  "stars": 18283
  },
  "gronxb/codex-relay": {
   "archived": false,
   "created": "2026-04-27",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "Apache-2.0",
-  "pushed": "2026-11-23",
-  "stars": 755
+  "pushed": "2026-11-26",
+  "stars": 762
  },
  "happier-dev/happier": {
   "archived": false,
   "created": "2025-12-16",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "MIT",
-  "pushed": "2026-11-23",
-  "stars": 2268
+  "pushed": "2026-11-30",
+  "stars": 2329
  },
  "iamr0s/Ruto-GLM": {
   "archived": false,
   "created": "2025-12-25",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": null,
   "pushed": "2026-01-11",
-  "stars": 734
+  "stars": 738
  },
  "inclusionAI/UI-Venus": {
   "archived": false,
   "created": "2025-08-15",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": null,
   "pushed": "2026-10-28",
   "stars": 1083
  },
  "jackwener/DSH-Android": {
-  "archived": true,
+  "archived": false,
   "created": "2026-10-27",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "Apache-2.0",
-  "pushed": "2026-11-06",
-  "stars": 1035
+  "pushed": "2026-11-29",
+  "stars": 1118
  },
  "joshuayoes/ios-simulator-mcp": {
   "archived": false,
   "created": "2025-03-20",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "MIT",
   "pushed": "2026-11-10",
   "stars": 2237
@@ -306,209 +306,209 @@
  "kellyvv/PhoneClaw": {
   "archived": false,
   "created": "2026-04-04",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "Apache-2.0",
   "pushed": "2026-08-06",
-  "stars": 1297
+  "stars": 1305
  },
  "kuafuai/andee": {
   "archived": false,
   "created": "2026-09-17",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "NOASSERTION",
-  "pushed": "2026-11-20",
-  "stars": 6185
+  "pushed": "2026-11-28",
+  "stars": 5632
  },
  "lxe/phoneuse": {
   "archived": false,
   "created": "2026-11-07",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "MIT",
-  "pushed": "2026-11-23",
-  "stars": 705
+  "pushed": "2026-11-25",
+  "stars": 726
  },
  "lycorp-jp/sim-use": {
   "archived": false,
   "created": "2026-06-26",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "Apache-2.0",
-  "pushed": "2026-11-19",
-  "stars": 1558
+  "pushed": "2026-11-27",
+  "stars": 1562
  },
  "minitap-ai/mobile-use": {
   "archived": false,
   "created": "2025-08-16",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "Apache-2.0",
   "pushed": "2026-11-15",
-  "stars": 3416
+  "stars": 3428
  },
  "mobile-next/mobile-mcp": {
   "archived": false,
   "created": "2025-03-28",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "Apache-2.0",
-  "pushed": "2026-11-22",
-  "stars": 10819
+  "pushed": "2026-11-24",
+  "stars": 11001
  },
  "nano-muse/nanoMuse": {
   "archived": false,
   "created": "2026-09-23",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "GPL-3.0",
-  "pushed": "2026-11-23",
-  "stars": 3652
+  "pushed": "2026-11-30",
+  "stars": 3807
  },
  "newo-ether/Agora": {
   "archived": false,
   "created": "2026-02-21",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "GPL-3.0",
-  "pushed": "2026-11-22",
-  "stars": 653
+  "pushed": "2026-11-29",
+  "stars": 713
  },
  "niki914/zafiro": {
   "archived": false,
   "created": "2026-06-05",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "MIT",
-  "pushed": "2026-11-22",
-  "stars": 392
+  "pushed": "2026-11-28",
+  "stars": 405
  },
  "omnimind-ai/OmniBot": {
   "archived": false,
   "created": "2026-03-18",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "NOASSERTION",
-  "pushed": "2026-11-22",
-  "stars": 2155
+  "pushed": "2026-11-29",
+  "stars": 2172
  },
  "pingdotgg/t3code": {
   "archived": false,
   "created": "2026-02-08",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "MIT",
-  "pushed": "2026-11-23",
-  "stars": 73369
+  "pushed": "2026-11-30",
+  "stars": 84535
  },
  "rounak/PhoneAgent": {
   "archived": false,
   "created": "2025-05-30",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "MIT",
   "pushed": "2026-08-15",
-  "stars": 808
+  "stars": 813
  },
  "showlab/Awesome-GUI-Agent": {
   "archived": false,
   "created": "2024-06-28",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": null,
   "pushed": "2025-08-17",
-  "stars": 1222
+  "stars": 1223
  },
  "siteboon/claudecodeui": {
   "archived": false,
   "created": "2025-06-25",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "AGPL-3.0",
-  "pushed": "2026-11-19",
-  "stars": 14735
+  "pushed": "2026-11-27",
+  "stars": 14850
  },
  "sky22333/skyadb": {
   "archived": false,
   "created": "2026-05-26",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "GPL-3.0",
   "pushed": "2026-11-21",
-  "stars": 789
+  "stars": 810
  },
  "software-mansion/argent": {
   "archived": false,
   "created": "2026-02-23",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "Apache-2.0",
-  "pushed": "2026-11-23",
-  "stars": 3226
+  "pushed": "2026-11-30",
+  "stars": 3270
  },
  "suyiiyii/AutoGLM-GUI": {
   "archived": false,
   "created": "2025-12-09",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "Apache-2.0",
-  "pushed": "2026-11-21",
-  "stars": 1139
+  "pushed": "2026-11-29",
+  "stars": 1140
  },
  "takahirom/arbigent": {
   "archived": false,
   "created": "2024-12-31",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "Apache-2.0",
-  "pushed": "2026-10-02",
-  "stars": 658
+  "pushed": "2026-11-27",
+  "stars": 657
  },
  "techjarves/Mobile-Harness": {
   "archived": false,
   "created": "2026-08-20",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "MIT",
-  "pushed": "2026-11-14",
-  "stars": 982
+  "pushed": "2026-11-30",
+  "stars": 1020
  },
  "wangzan101/Mika": {
   "archived": false,
   "created": "2026-10-29",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "Apache-2.0",
-  "pushed": "2026-11-23",
-  "stars": 9718
+  "pushed": "2026-11-30",
+  "stars": 10349
  },
  "wangzhishou/OneBox": {
   "archived": false,
   "created": "2026-08-08",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "Apache-2.0",
-  "pushed": "2026-11-21",
-  "stars": 1200
+  "pushed": "2026-11-30",
+  "stars": 1209
  },
  "web-infra-dev/midscene": {
   "archived": false,
   "created": "2024-07-23",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "MIT",
-  "pushed": "2026-11-23",
-  "stars": 15718
+  "pushed": "2026-11-30",
+  "stars": 15812
  },
  "witchan/ios-mcp": {
   "archived": false,
   "created": "2026-04-07",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "MIT",
   "pushed": "2026-09-27",
-  "stars": 701
+  "stars": 712
  },
  "zai-org/CogAgent": {
   "archived": false,
   "created": "2023-11-28",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "Apache-2.0",
   "pushed": "2026-10-12",
-  "stars": 1202
+  "stars": 1203
  },
  "zai-org/Open-AutoGLM": {
   "archived": false,
   "created": "2025-12-08",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "Apache-2.0",
   "pushed": "2026-03-06",
-  "stars": 26655
+  "stars": 26699
  },
  "zhongerxin/iPhone-use": {
   "archived": false,
   "created": "2026-10-06",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "MIT",
   "pushed": "2026-10-22",
-  "stars": 5083
+  "stars": 5137
  }
 }
