@@ -139,6 +139,13 @@ categories:
         note_zh: "作者提醒：有第三方用它的代码改名打包分发，请从官方仓库下载"
         note_en: "The author warns a third party repackaged it under another name; download from the official repo"
 
+      - repo: Townsvilledh/free-agent
+        zh: "Lille：免费、开源（MIT）的安卓自主 AI 智能体，有持久聊天、在可见浏览器面板中执行任务、加密备份到自己的 Google Drive，以及有硬性上限的配套钱包（每笔 USD 5、每天 USD 20）；无需电脑、root 或自备模型 API Key。"
+        en: "Lille, a free open-source (MIT) autonomous AI agent for Android with persistent chats, tasks in a visible browser panel, encrypted backup to your own Google Drive and a hard-capped companion wallet (USD 5 per transaction, USD 20 per day); no computer, root or model API key to buy."
+        os: [android]
+        note_zh: "任务在 Lille 自己的可见浏览器面板中运行；免费 APK 通过邀请页下载，仓库没有 GitHub Releases"
+        note_en: "Tasks run in Lille's own visible browser panel; free APK via the invite page, no GitHub Releases"
+
   - id: iphone
     zh: "iPhone 上的 AI 智能体"
     en: "Agent apps for iPhone"
