@@ -12,13 +12,13 @@ The "AI phone" is moving from launch events into everyone's hands: say "sum up t
 
 This list is for people who want to use them, not a paper list. It sorts the tools by your device and setup and shows, for each one, Android or iPhone support, whether it needs a computer or root, and whether it can use a local model.
 
-61 projects · data refreshed 2026-12-21
+62 projects · data refreshed 2026-12-26
 
 ## Contents
 
 - [Pick by your setup](#pick)
 - [Good to know](#rules)
-- [Agent apps for Android phones](#cat-android) (18)
+- [Agent apps for Android phones](#cat-android) (19)
 - [Agent apps for iPhone](#cat-iphone) (3)
 - [Let Claude Code or Codex drive your phone](#cat-remote) (7)
 - [Phone agent frameworks: a computer drives the phone over ADB](#cat-frameworks) (9)
@@ -84,6 +84,7 @@ Install one APK and go, no computer needed. Most read and tap the screen through
 - **[Agora](https://github.com/newo-ether/Agora)** · ★ 805 · 🔑<br>A bring-your-own-key LLM client for Android with multiple providers, agent workflows and remote device control.<br><sub>Android · updated 2026-12 · GPL-3.0</sub><br><sub>💡 The author warns a third party repackaged it under another name; download from the official repo</sub>
 - **[Ruto-GLM](https://github.com/iamr0s/Ruto-GLM)** · ★ 740 · 🀄<br>A phone-side automation framework built on Open-AutoGLM: with Shizuku it runs tasks on a virtual display in the background, leaving your main screen free, and can run app instances side by side.<br><sub>Android · updated 2026-01</sub><br><sub>💡 Needs Shizuku</sub>
 - **[zafiro](https://github.com/niki914/zafiro)** · ★ 435 · 🔑<br>An Android agent that understands the screen and works across apps, with skills, MCP, memory, Termux, a safety guard and session management.<br><sub>Android · updated 2026-12 · MIT</sub><br><sub>💡 Uses Accessibility for native apps and Shizuku for others, no root needed</sub>
+- **[Flint-agent](https://github.com/Copfire-Studio/Flint-agent)** · ★ 1 · 🔑 🀄 🆕<br>A full-featured AI agent that lives in your pocket: no computer, no root. It drives any app through the Accessibility service, ships a real Alpine terminal inside a PRoot sandbox, bundles file, web, long-term memory, MCP and plugin tools, talks to DeepSeek or any OpenAI-compatible model, auto-compacts long context, and speaks 58 languages (formerly DShAndroid).<br><sub>Android · updated 2026-12 · MIT</sub><br><sub>💡 No endpoint is preset on a fresh install: add your provider and API key. Driving the phone needs Accessibility enabled by hand in system settings. Android 6.0+ on arm64</sub>
 
 <a id="cat-iphone"></a>
 ## Agent apps for iPhone

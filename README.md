@@ -12,13 +12,13 @@
 
 这份清单面向想动手用的人，而不是论文清单：按你的设备和用法整理这些工具，标明支持安卓还是 iPhone、要不要电脑、要不要 root、能不能用本地模型。
 
-收录 61 个项目 · 数据更新于 2026-12-21
+收录 62 个项目 · 数据更新于 2026-12-26
 
 ## 目录
 
 - [按你的情况挑](#pick)
 - [用之前先知道](#rules)
-- [装在安卓手机上的 AI 智能体](#cat-android)（18）
+- [装在安卓手机上的 AI 智能体](#cat-android)（19）
 - [iPhone 上的 AI 智能体](#cat-iphone)（3）
 - [用电脑上的 Claude Code、Codex 操作手机](#cat-remote)（7）
 - [手机 Agent 框架：电脑通过 ADB 控制手机](#cat-frameworks)（9）
@@ -84,6 +84,7 @@
 - **[Agora](https://github.com/newo-ether/Agora)** · ★ 805 · 🔑<br>自带 API Key 的安卓大模型客户端，支持多服务商、Agent 工作流和远程设备控制。<br><sub>Android · 更新于 2026-12 · GPL-3.0</sub><br><sub>💡 作者提醒：有第三方用它的代码改名打包分发，请从官方仓库下载</sub>
 - **[Ruto-GLM](https://github.com/iamr0s/Ruto-GLM)** · ★ 740 · 🀄<br>基于 Open-AutoGLM 的手机端自动化框架：借助 Shizuku 在虚拟屏幕上后台执行任务，主屏照常使用，还能多开应用。<br><sub>Android · 更新于 2026-01</sub><br><sub>💡 需要 Shizuku</sub>
 - **[zafiro](https://github.com/niki914/zafiro)** · ★ 435 · 🔑<br>看懂屏幕、跨 App 操作的安卓 Agent，支持 Skill、MCP、记忆和 Termux，带安全防护和会话管理。<br><sub>Android · 更新于 2026-12 · MIT</sub><br><sub>💡 原生 App 用无障碍服务操作，其他 App 可用 Shizuku，无需 Root</sub>
+- **[Flint-agent](https://github.com/Copfire-Studio/Flint-agent)** · ★ 1 · 🔑 🀄 🆕<br>口袋里的全功能 AI Agent：无需电脑、无需 root，无障碍服务读屏点按操控任意 App，内置 PRoot 沙箱里的真实 Alpine 终端，配齐文件、联网、长期记忆、MCP 与插件工具，直连 DeepSeek 或任意 OpenAI 兼容模型，长上下文自动压缩，界面支持 58 种语言（原名 DShAndroid）。<br><sub>Android · 更新于 2026-12 · MIT</sub><br><sub>💡 全新安装不预设接口，要自己添加服务商和 API Key；操作手机界面需在系统设置里手动开启无障碍权限；Android 6.0 及以上，arm64</sub>
 
 <a id="cat-iphone"></a>
 ## iPhone 上的 AI 智能体
