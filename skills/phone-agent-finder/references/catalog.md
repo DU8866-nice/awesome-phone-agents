@@ -72,6 +72,10 @@ Generated from data/tools.yaml. Fields: repo | stars | last push | os | flags (p
   - 看懂屏幕、跨 App 操作的安卓 Agent，支持 Skill、MCP、记忆和 Termux，带安全防护和会话管理。
   - An Android agent that understands the screen and works across apps, with skills, MCP, memory, Termux, a safety guard and session management.
   - caveat: Uses Accessibility for native apps and Shizuku for others, no root needed
+- https://github.com/Copfire-Studio/Flint-agent | stars=1 | pushed=2026-12-26 | os=android | flags=byok,cn
+  - 口袋里的全功能 AI Agent：无需电脑、无需 root，无障碍服务读屏点按操控任意 App，内置 PRoot 沙箱里的真实 Alpine 终端，配齐文件、联网、长期记忆、MCP 与插件工具，直连 DeepSeek 或任意 OpenAI 兼容模型，长上下文自动压缩，界面支持 58 种语言（原名 DShAndroid）。
+  - A full-featured AI agent that lives in your pocket: no computer, no root. It drives any app through the Accessibility service, ships a real Alpine terminal inside a PRoot sandbox, bundles file, web, long-term memory, MCP and plugin tools, talks to DeepSeek or any OpenAI-compatible model, auto-compacts long context, and speaks 58 languages (formerly DShAndroid).
+  - caveat: No endpoint is preset on a fresh install: add your provider and API key. Driving the phone needs Accessibility enabled by hand in system settings. Android 6.0+ on arm64
 
 ## iPhone 上的 AI 智能体 / Agent apps for iPhone
 

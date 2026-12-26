@@ -138,6 +138,14 @@ categories:
         byok: true
         note_zh: "作者提醒：有第三方用它的代码改名打包分发，请从官方仓库下载"
         note_en: "The author warns a third party repackaged it under another name; download from the official repo"
+      - repo: Copfire-Studio/Flint-agent
+        zh: "口袋里的全功能 AI Agent：无需电脑、无需 root，无障碍服务读屏点按操控任意 App，内置 PRoot 沙箱里的真实 Alpine 终端，配齐文件、联网、长期记忆、MCP 与插件工具，直连 DeepSeek 或任意 OpenAI 兼容模型，长上下文自动压缩，界面支持 58 种语言（原名 DShAndroid）。"
+        en: "A full-featured AI agent that lives in your pocket: no computer, no root. It drives any app through the Accessibility service, ships a real Alpine terminal inside a PRoot sandbox, bundles file, web, long-term memory, MCP and plugin tools, talks to DeepSeek or any OpenAI-compatible model, auto-compacts long context, and speaks 58 languages (formerly DShAndroid)."
+        os: [android]
+        byok: true
+        cn: true
+        note_zh: "全新安装不预设接口，要自己添加服务商和 API Key；操作手机界面需在系统设置里手动开启无障碍权限；Android 6.0 及以上，arm64"
+        note_en: "No endpoint is preset on a fresh install: add your provider and API key. Driving the phone needs Accessibility enabled by hand in system settings. Android 6.0+ on arm64"
 
   - id: iphone
     zh: "iPhone 上的 AI 智能体"
