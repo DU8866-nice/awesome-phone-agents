@@ -220,6 +220,13 @@ categories:
         os: [ios]
         root: true
         cn: true
+      - repo: opfrags/tumaloop
+        zh: "自托管的 Python MCP 服务器，让 ChatGPT、Claude 等通过 WebDriverAgent 操作真实 iPhone：按标签点击、输入、读取屏幕全部文字，一次 run_steps 调用最多串起 30 步操作。"
+        en: "A self-hosted Python MCP server that lets ChatGPT, Claude and other MCP clients operate a real iPhone through WebDriverAgent: tap by label, type and read all on-screen text, with one run_steps call chaining up to 30 actions."
+        os: [ios]
+        pc: true
+        note_zh: "需要自行签名安装 WebDriverAgent，手机通过你自己的 Tailscale 网络连接；已在 Windows 11 和 iPhone 11 上测试"
+        note_en: "You sign and install the WebDriverAgent runner yourself, and the phone is reached over your own Tailscale network; tested on Windows 11 with an iPhone 11"
 
   - id: frameworks
     zh: "手机 Agent 框架：电脑通过 ADB 控制手机"
